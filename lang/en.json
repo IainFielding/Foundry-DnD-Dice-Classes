@@ -1,0 +1,21 @@
+{
+  "SOGROM_DND_DICE.Headings.sogrom-dnd-dice-classes": "D&D: Classes",
+  "SOGROM_DND_DICE.Settings.Animate.Name": "Animated dice",
+  "SOGROM_DND_DICE.Settings.Animate.Hint": "These dice move while they're on the table. Turn this off if dice slow your computer down. It only changes what you see.",
+  "SOGROM_DND_DICE.Mark.Name": "Highest side",
+  "SOGROM_DND_DICE.Mark.number": "The number (20 on a d20)",
+  "SOGROM_DND_DICE.Mark.dnd": "D&D dragon ampersand",
+  "SOGROM_DND_DICE.Set.artificer": "Artificer",
+  "SOGROM_DND_DICE.Set.barbarian": "Barbarian",
+  "SOGROM_DND_DICE.Set.bard": "Bard",
+  "SOGROM_DND_DICE.Set.cleric": "Cleric",
+  "SOGROM_DND_DICE.Set.druid": "Druid",
+  "SOGROM_DND_DICE.Set.fighter": "Fighter",
+  "SOGROM_DND_DICE.Set.monk": "Monk",
+  "SOGROM_DND_DICE.Set.paladin": "Paladin",
+  "SOGROM_DND_DICE.Set.ranger": "Ranger",
+  "SOGROM_DND_DICE.Set.rogue": "Rogue",
+  "SOGROM_DND_DICE.Set.sorcerer": "Sorcerer",
+  "SOGROM_DND_DICE.Set.warlock": "Warlock",
+  "SOGROM_DND_DICE.Set.wizard": "Wizard"
+}
