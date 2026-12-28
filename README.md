@@ -6,7 +6,76 @@ Roll with dice for your Dungeons & Dragons class in Foundry VTT. There are 13 se
 
 > **For personal use only.** You're welcome to install the module and roll its dice in your own games. Please don't copy, reuse, share or republish any of it. Only Foundry Gaming, which makes Foundry VTT, may distribute it. This isn't an open source project, and contributions aren't accepted. See the [LICENSE](LICENSE).
 
-[Installing](#installing) · [Choosing your dice](#choosing-your-dice) · [Settings](#settings) · [Coins](#coins) · [Hidden rolls](#hidden-rolls) · [The dice](#the-dice) · [Sogrom's other dice](#sogroms-other-dice)
+[The dice](#the-dice) · [Installing](#installing) · [Choosing your dice](#choosing-your-dice) · [Settings](#settings) · [Coins](#coins) · [Hidden rolls](#hidden-rolls) · [Sogrom's other dice](#sogroms-other-dice)
+
+## The dice
+
+Every set has a d2, d4, d6, d8, d10, d12, d20, d100, a Fate die (`/roll 1df`) and a coin. These are the d20s, as they look in Foundry. Sets marked 🔆 also glow.
+
+Each has its class's own symbol, in its look and on its coin. The symbols come from the D&D system. The Artificer's comes from the official Eberron: Forge of the Artificer module, and is a cog if you don't have that.
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="200">
+      <img src="docs/moving/artificer.webp" width="190" alt="Artificer d20"><br>
+      <b>Artificer</b><br>A blueprint, with its machine already turning
+    </td>
+    <td align="center" valign="top" width="200">
+      <img src="docs/moving/barbarian.webp" width="190" alt="Barbarian d20"><br>
+      <b>Barbarian</b><br>Rage that smoulders under the skin
+    </td>
+    <td align="center" valign="top" width="200">
+      <img src="docs/moving/bard.webp" width="190" alt="Bard d20"><br>
+      <b>Bard</b><br>Music that ripples along its staves
+    </td>
+    <td align="center" valign="top" width="200">
+      <img src="docs/moving/cleric.webp" width="190" alt="Cleric d20"><br>
+      <b>Cleric</b><br>A rose window, with the sun moving behind
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="200">
+      <img src="docs/moving/druid.webp" width="190" alt="Druid d20"><br>
+      <b>Druid</b><br>Tree rings that turn with the seasons, and a few tracks
+    </td>
+    <td align="center" valign="top" width="200">
+      <img src="docs/moving/fighter.webp" width="190" alt="Fighter d20"><br>
+      <b>Fighter</b><br>Plate armour catching the light
+    </td>
+    <td align="center" valign="top" width="200">
+      <img src="docs/moving/monk.webp" width="190" alt="Monk d20"><br>
+      <b>Monk</b><br>Ripples through a raked garden
+    </td>
+    <td align="center" valign="top" width="200">
+      <img src="docs/moving/paladin.webp" width="190" alt="Paladin d20"><br>
+      <b>Paladin 🔆</b><br>Golden wings, with a steady light
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="200">
+      <img src="docs/moving/ranger.webp" width="190" alt="Ranger d20"><br>
+      <b>Ranger</b><br>Wild hills, with the trail marked out
+    </td>
+    <td align="center" valign="top" width="200">
+      <img src="docs/moving/rogue.webp" width="190" alt="Rogue d20"><br>
+      <b>Rogue</b><br>Moonlight through the shutters
+    </td>
+    <td align="center" valign="top" width="200">
+      <img src="docs/moving/sorcerer.webp" width="190" alt="Sorcerer d20"><br>
+      <b>Sorcerer 🔆</b><br>Wild magic, never the same twice
+    </td>
+    <td align="center" valign="top" width="200">
+      <img src="docs/moving/warlock.webp" width="190" alt="Warlock d20"><br>
+      <b>Warlock 🔆</b><br>The patron's eye, burning like an eclipse
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="200">
+      <img src="docs/moving/wizard.webp" width="190" alt="Wizard d20"><br>
+      <b>Wizard</b><br>A spellbook writing itself
+    </td>
+  </tr>
+</table>
 
 ## Installing
 
@@ -46,75 +115,6 @@ Flip a coin with `/roll 1dc`. It's gold in every set, with the class's own symbo
 ## Hidden rolls
 
 Each set has its own ghost dice, with "?" on every side, so a hidden roll doesn't give its result away. They don't move or glow. Turn on **Show Ghost dice for hidden rolls** in Dice So Nice's settings.
-
-## The dice
-
-Every set has a d2, d4, d6, d8, d10, d12, d20, d100, a Fate die (`/roll 1df`) and a coin. Sets marked 🔆 also glow.
-
-Each has its class's own symbol, in its look and on its coin. The symbols come from the D&D system. The Artificer's comes from the official Eberron: Forge of the Artificer module, and is a cog if you don't have that.
-
-<table>
-  <tr>
-    <td align="center" valign="top" width="200">
-      <img src="assets/dice/artificer/picture.webp" width="128" alt="Artificer d20"><br>
-      <b>Artificer</b><br>A blueprint, with its machine already turning
-    </td>
-    <td align="center" valign="top" width="200">
-      <img src="assets/dice/barbarian/picture.webp" width="128" alt="Barbarian d20"><br>
-      <b>Barbarian</b><br>Rage that smoulders under the skin
-    </td>
-    <td align="center" valign="top" width="200">
-      <img src="assets/dice/bard/picture.webp" width="128" alt="Bard d20"><br>
-      <b>Bard</b><br>Music that ripples along its staves
-    </td>
-    <td align="center" valign="top" width="200">
-      <img src="assets/dice/cleric/picture.webp" width="128" alt="Cleric d20"><br>
-      <b>Cleric</b><br>A rose window, with the sun moving behind
-    </td>
-  </tr>
-  <tr>
-    <td align="center" valign="top" width="200">
-      <img src="assets/dice/druid/picture.webp" width="128" alt="Druid d20"><br>
-      <b>Druid</b><br>Tree rings that turn with the seasons, and a few tracks
-    </td>
-    <td align="center" valign="top" width="200">
-      <img src="assets/dice/fighter/picture.webp" width="128" alt="Fighter d20"><br>
-      <b>Fighter</b><br>Plate armour catching the light
-    </td>
-    <td align="center" valign="top" width="200">
-      <img src="assets/dice/monk/picture.webp" width="128" alt="Monk d20"><br>
-      <b>Monk</b><br>Ripples through a raked garden
-    </td>
-    <td align="center" valign="top" width="200">
-      <img src="assets/dice/paladin/picture.webp" width="128" alt="Paladin d20"><br>
-      <b>Paladin 🔆</b><br>Golden wings, with a steady light
-    </td>
-  </tr>
-  <tr>
-    <td align="center" valign="top" width="200">
-      <img src="assets/dice/ranger/picture.webp" width="128" alt="Ranger d20"><br>
-      <b>Ranger</b><br>Wild hills, with the trail marked out
-    </td>
-    <td align="center" valign="top" width="200">
-      <img src="assets/dice/rogue/picture.webp" width="128" alt="Rogue d20"><br>
-      <b>Rogue</b><br>Moonlight through the shutters
-    </td>
-    <td align="center" valign="top" width="200">
-      <img src="assets/dice/sorcerer/picture.webp" width="128" alt="Sorcerer d20"><br>
-      <b>Sorcerer 🔆</b><br>Wild magic, never the same twice
-    </td>
-    <td align="center" valign="top" width="200">
-      <img src="assets/dice/warlock/picture.webp" width="128" alt="Warlock d20"><br>
-      <b>Warlock 🔆</b><br>The patron's eye, burning like an eclipse
-    </td>
-  </tr>
-  <tr>
-    <td align="center" valign="top" width="200">
-      <img src="assets/dice/wizard/picture.webp" width="128" alt="Wizard d20"><br>
-      <b>Wizard</b><br>A spellbook writing itself
-    </td>
-  </tr>
-</table>
 
 ## Sogrom's other dice
 
